@@ -1,0 +1,201 @@
+body{
+    background-color: #f0f0f0;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.navbar {   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1rem, 2vw, 2.5rem);
+  padding: clamp(0.5rem, 1vw, 1rem) clamp(1rem, 2vw, 2rem);
+  background-color: #76c4c2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: 'Bebas Neue', cursive;
+}
+
+.navbar a { 
+    color: #333;
+    text-decoration: none;
+}
+
+.text{
+    justify-content: center;
+    display: flex;
+    color: rgb(54, 82, 82);
+    font-family: 'Berkshire Swash', cursive;
+}
+
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 6px;
+    margin-bottom: 0px;
+    font-family: 'Berkshire Swash', cursive;
+}
+p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0px;
+    margin-bottom: 0px auto;
+}
+
+.table{
+    margin: 0 auto;
+    border: none;
+    border-collapse: collapse;
+    font-family: 'Berkshire Swash', cursive;
+    width: 50%;
+}
+
+.table th{
+    background-color: #83bdcd;
+    border: 1px solid #121212;
+    font-weight: 50px;
+}
+.table td {
+    border: 1px solid #121212;
+   
+}
+
+.bebas{
+    font-family: 'Bebas Neue', cursive;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #466e6c;
+}
+
+.box{
+    background-color: #f9efef;
+    box-shadow: 0 2px 4px rgba(9, 8, 8, 0.1);
+    border-radius: 10px;
+    padding: 5px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    max-width: calc(100% - 2rem);
+    margin: 0 auto;
+
+}
+
+.form{
+    box-sizing: border-box;
+    background-color: #ebefefd5;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    max-width: calc(100% - 2rem);
+    margin: 0 auto;
+}
+
+.form-label{
+    font-family: 'Bebas Neue', cursive;
+    margin-bottom: 5px;
+    color: #3e6866;
+}
+
+.inputan{
+    margin: 10px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    padding-left: 1px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inputan:focus{
+    border-color: #3e6866;
+    outline: 2px solid rgba(62, 104, 102, 0.3);
+    outline-offset: 1px;
+    box-shadow: 0 0 5px rgba(62, 104, 102, 0.35);
+}
+
+.submit-button{
+    background-color: #b5e9e6;
+    color: #332f2f;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 250px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: 'Bebas Neue', cursive;
+}
+
+.submit-button:hover{
+    background-color: #82c9c4;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.footer{
+    background-color: #9ec3ca;
+    color: #fff;
+    text-align: center;
+    padding: 5px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 17px;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.pendataan{
+    width: 400px;
+    max-width: calc(100% - 2rem);
+    margin: 0 auto;
+    margin-top: 20px;
+    border-collapse: collapse;
+    font-family: 'Berkshire Swash', cursive;
+    padding: 100px;
+    width: 70%;
+}
+
+.pendataan th{
+    background-color: #bbecf9;
+    border: 1px solid #121212;
+    padding: 8px;
+}
+.pendataan td {
+    border: 1px solid #121212;
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+.hapus-button {
+    background-color: #dc7777;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-family: 'Bebas Neue', cursive;
+    margin: 0 auto;
+}
+
+.hapus-button:hover {
+    background-color: #b94f4f;
+}
+
+
+@media (max-width: 768px) {
+    .form {
+        width: 90%;
+    }
+}
